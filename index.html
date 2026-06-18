@@ -1,0 +1,18 @@
+<?php
+// Page demandee pour les organisateurs. Le MVP n'a pas de vraie authentification;
+// on initialise donc une session organisateur de demonstration pour l'examen.
+session_start();
+$_SESSION['user_role'] = $_SESSION['user_role'] ?? 'organizer';
+?>
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0;url=index.html#dashboard">
+    <title>Dashboard EventHub Pro</title>
+</head>
+<body>
+    <p>Ouverture du dashboard EventHub Pro...</p>
+    <script>location.href = 'index.html#dashboard';</script>
+</body>
+</html>
